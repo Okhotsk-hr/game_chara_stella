@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "family": "紅野",
+      "given": "朱音"
+    },
+    "name_read": {
+      "family": "くれの",
+      "given": "あかね"
+    },
+    "full_name": "紅野 朱音",
+    "full_name_read": "くれの あかね",
+    "planet": "火星",
+    "animal": "キツネ"
+  },
+  {
+    "id": 2,
+    "name": {
+      "family": "天城",
+      "given": "雷牙"
+    },
+    "name_read": {
+      "family": "あまぎ",
+      "given": "らいが"
+    },
+    "full_name": "天城 雷牙",
+    "full_name_read": "あまぎ らいが",
+    "planet": "木星",
+    "animal": "ライオン"
+  },
+  {
+    "id": 3,
+    "name": {
+      "family": "輪月",
+      "given": "夜空"
+    },
+    "name_read": {
+      "family": "りんげつ",
+      "given": "よぞら"
+    },
+    "full_name": "輪月 夜空",
+    "full_name_read": "りんげつ よぞら",
+    "planet": "土星",
+    "animal": "フクロウ"
+  },
+  {
+    "id": 4,
+    "name": {
+      "family": "深海",
+      "given": "蒼"
+    },
+    "name_read": {
+      "family": "しんかい",
+      "given": "あおい"
+    },
+    "full_name": "深海 蒼",
+    "full_name_read": "しんかい あおい",
+    "planet": "海王星",
+    "animal": "イルカ"
+  },
+  {
+    "id": 5,
+    "name": {
+      "family": "星宮",
+      "given": "輝羽"
+    },
+    "name_read": {
+      "family": "ほしみや",
+      "given": "てるは"
+    },
+    "full_name": "星宮 輝羽",
+    "full_name_read": "ほしみや てるは",
+    "planet": "金星",
+    "animal": "クジャク"
+  },
+  {
+    "id": 6,
+    "name": {
+      "family": "森川",
+      "given": "陸"
+    },
+    "name_read": {
+      "family": "もりかわ",
+      "given": "りく"
+    },
+    "full_name": "森川 陸",
+    "full_name_read": "もりかわ りく",
+    "planet": "地球",
+    "animal": "オオカミ"
+  },
+  {
+    "id": 7,
+    "name": {
+      "family": "流星",
+      "given": "隼人"
+    },
+    "name_read": {
+      "family": "りゅうせい",
+      "given": "はやと"
+    },
+    "full_name": "流星 隼人",
+    "full_name_read": "りゅうせい はやと",
+    "planet": "水星",
+    "animal": "ハヤブサ"
+  },
+  {
+    "id": 8,
+    "name": {
+      "family": "氷室",
+      "given": "零"
+    },
+    "name_read": {
+      "family": "ひむろ",
+      "given": "れい"
+    },
+    "full_name": "氷室 零",
+    "full_name_read": "ひむろ れい",
+    "planet": "天王星",
+    "animal": "ペンギン"
+  }
+]
